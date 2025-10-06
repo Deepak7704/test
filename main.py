@@ -1,10 +1,34 @@
-from helper import ssum ,subtract,div
+import unittest
+from helper import subtract, div
+from main import mutlipy, sum  # Assuming your main code is in main.py
 
-def result():
-    print(ssum(5,8))
-    print(subtract(9,10))
-    print(mutlipy1(8,9))
-    print(div(8,8))
+class TestHelperFunctions(unittest.TestCase):
     
-def mutlipy1(a,b):
-    return a*b
+    def test_div(self):
+        self.assertEqual(div(8, 4), 2)
+        self.assertAlmostEqual(div(8, 89), 8 / 89)
+        with self.assertRaises(ZeroDivisionError):
+            div(5, 0)
+
+    def test_subtract(self):
+        self.assertEqual(subtract(99, 10), 89)
+        self.assertEqual(subtract(0, 10), -10)
+        self.assertEqual(subtract(-5, -10), 5)
+
+    def test_multiply(self):
+        self.assertEqual(mutlipy(2, 3), 6)
+        self.assertEqual(mutlipy(-2, 3), -6)
+        self.assertEqual(mutlipy(0, 100), 0)
+
+    def test_sum(self):
+        # Since your sum() prints result instead of returning, we’ll capture output
+        from io import StringIO
+        import sys
+        captured_output = StringIO()
+        sys.stdout = captured_output
+        sum(1, 9)
+        sys.stdout = sys.__stdout__
+        self.assertEqual(captured_output.getvalue().strip(), "10")
+
+if __name__ == '__main__':
+    unittest.main()
