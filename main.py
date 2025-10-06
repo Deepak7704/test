@@ -1,10 +1,10 @@
-from helper import subtract,div
+from helper import ssum ,subtract,div
 
-
-def mutlipy(a,b):
-    return a*b
-
-def sum(a,b):
-    print(a+b)
+def result():
+    print(ssum(5,8))
+    print(subtract(9,10))
+    print(mutlipy1(8,9))
+    print(div(8,8))
     
-sum(1,9)
+def mutlipy1(a,b):
+    return a*b
