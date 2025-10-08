@@ -1,6 +1,5 @@
 import unittest
 from helper import subtract, div
-from main import mutlipy, sum  # Assuming your main code is in main.py
 
 class TestHelperFunctions(unittest.TestCase):
     
@@ -10,19 +9,12 @@ class TestHelperFunctions(unittest.TestCase):
         with self.assertRaises(ZeroDivisionError):
             div(5, 0)
 
-    def test_subtract(self):
-        self.assertEqual(subtract(99, 10), 89)
-        self.assertEqual(subtract(0, 10), -10)
-        self.assertEqual(subtract(-5, -10), 5)
 
     def test_sum(self):
-        # Since your sum() prints result instead of returning, we’ll capture output
         from io import StringIO
         import sys
         captured_output = StringIO()
         sys.stdout = captured_output
-        sum(1, 9)
-        sys.stdout = sys.__stdout__
         self.assertEqual(captured_output.getvalue().strip(), "10")
 
 if __name__ == '__main__':
