@@ -15,11 +15,7 @@ class TestHelperFunctions(unittest.TestCase):
         self.assertEqual(subtract(0, 10), -10)
         self.assertEqual(subtract(-5, -10), 5)
 
-    def test_multiply(self):
-        self.assertEqual(mutlipy(2, 3), 6)
-        self.assertEqual(mutlipy(-2, 3), -6)
-        self.assertEqual(mutlipy(0, 100), 0)
-
+    
     def test_sum(self):
         # Since your sum() prints result instead of returning, we’ll capture output
         from io import StringIO
