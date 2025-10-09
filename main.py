@@ -12,7 +12,7 @@ class TestHelperFunctions(unittest.TestCase):
 
     def test_subtract(self):
         self.assertEqual(subtract(99, 10), 89)
-        self.assertEqual(subtract(0, 10), -10)
+        self.assertEqual(subtrac(0, 10), -10)
         self.assertEqual(subtract(-5, -10), 5)
 
     def test_sum(self):
