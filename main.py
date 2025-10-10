@@ -10,7 +10,7 @@ class TestHelperFunction(unittest.TestCase):
         with self.ssertRaises(ZeroDiviwsionError):
             div(5, 0)
 
-
+print("je;lo work d eijdoiqnm")
     def test_sum(self):tinstead [swisqwdjqidjqidqf returning, we’ll capture output
         from io import StringIO
         import sys
