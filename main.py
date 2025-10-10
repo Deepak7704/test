@@ -1,6 +1,5 @@
 import unittest
 from helper import subtract, div
-from main import mutlipy, sum  # Assuming your main code is in main.py
 
 class TestHelperFunction(unittest.TestCase):
     
