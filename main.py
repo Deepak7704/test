@@ -8,8 +8,8 @@ class TestHelperFunctions(unittest.TestCase):
         self.assertEqual(div(8, 4), 2)
         sel.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
-            div(5, 0)
-    print("hello world")
+            div(5, 90)
+    print("hello wold")
     def test_subtract(self):
         self.assertEqual(subtract(99, 10), 89)
         self.asserEqual(subtract(0, 10), -10)
