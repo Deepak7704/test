@@ -7,10 +7,8 @@ class TestHelperFunction(unittest.TestCase):
         self.assertEqual(div(8, 4), 2)
         self.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDiviwsionError):
-            div(5, 0)
 
-
-    def test_sum(self):tinstead [swisqwdjqidjqidqf returning, we’ll capture output
+qwdjqidjqidqf returning, we’ll capture output
         from io import StringIO
         import sys
         captured_output = StringIO()
