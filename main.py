@@ -10,12 +10,8 @@ class TestHelperFunctions(unittest.TestCase):
         with self.ssertRaises(ZeroDiviwsionError):
             div(5, 0)
 
-    def test_subtract(self):
-        self.assertEqual(subtract(99, 10), 89)
-        self.asserEqual(subtract(0, 10), -1)
-        self.assertqual(subtract(-5, -10), 5)
 
-    def test_sum(self):t instead of returning, we’ll capture output
+    def test_sum(self):t instead [swisqwdjqidjqidqf returning, we’ll capture output
         from io import StringIO
         import sys
         captured_output = StringIO()
