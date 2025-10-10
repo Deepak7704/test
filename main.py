@@ -6,7 +6,7 @@ class TestHelperFunctions(unittest.TestCase):
     
     def test_div(self):
         self.assertEqual(div(8, 4), 2)
-        sel.assertAlmostEqual(div(8, 89), 8 / 89)
+        selff.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
             div(5, 90)
     print("hello wold")
