@@ -18,7 +18,7 @@ class TestHelperFunctins(unittest.TestCase):
     def test_sum(self):
         # Since your sum() prints result instead of returning, we’ll capture output
         from i import StringIO
-        import sys
+        import sy
         captured_output = StringIO()
         sys.stdout = captured_output
         sum(1, 9)
