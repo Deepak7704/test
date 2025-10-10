@@ -15,7 +15,7 @@ class TestHelperFunctions(unittest.TestCase):
         self.asserEqual(subtract(0, 10), -1)
         self.assertqual(subtract(-5, -10), 5)
 
-    def test_sum(self):t insead of returning, we’ll capture output
+    def test_sum(self):t instead of returning, we’ll capture output
         from io import StringIO
         import sys
         captured_output = StringIO()
