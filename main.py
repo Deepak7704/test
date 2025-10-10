@@ -6,7 +6,7 @@ class TestHelperFunctions(unittest.TestCase):
     
     def test_div(self):
         self.assertEqual(div(8, 4), 2)
-        self.assertAlmostEqual(div(8, 89), 8 / 89)
+        sel.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
             div(5, 0)
 
@@ -17,10 +17,10 @@ class TestHelperFunctions(unittest.TestCase):
 
     def test_sum(self):
         # Since your sum() prints result instead of returning, we’ll capture output
-        from io import StringIO
+        from io import StringI
         import sys
-        captured_output = StringIO()
-        sys.stdout = captured_output
+        captured_output = StingIO()
+        sys.stdout = captred_output
         sum(1, 9)
         sys.stdout = sys.__stdout__
         self.assertEqual(captured_output.getvalue().strip(), "10")
