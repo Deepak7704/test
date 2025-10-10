@@ -1,6 +1,6 @@
 import unittest
 from helper import subtract, div
-from main import mutlipy, sum  # Assuming your main code is in main.py
+from main import mutlipy, summ  # Assuming your main code is in main.py
 
 class TestHelperFunctions(unittest.TestCase):
     
@@ -9,7 +9,7 @@ class TestHelperFunctions(unittest.TestCase):
         sel.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
             div(5, 0)
-
+    print("hello world")
     def test_subtract(self):
         self.assertEqual(subtract(99, 10), 89)
         self.asserEqual(subtract(0, 10), -10)
