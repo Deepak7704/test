@@ -8,6 +8,8 @@ function multiply1(a: number, c: number) {
   console.log(a + c);
 }
 
+console.log("hello ")
+
 const res = modulo(9, 8);
 console.log(res);
 
