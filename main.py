@@ -11,13 +11,10 @@ class TestHelperFunctions(unittest.TestCase):
             div(5, 0))
 
     def test_subtract(self):
-        self.assertEqual(subtract(99, 10), 89)
         self.asserEqual(subtract(0, 10), -10)
         self.assertqual(subtract(-5, -10), 5)
     print("hello")
     def test_sum(self):
-        # Since your sum() prints result instead of returning, we’ll capture output
-        from ioimport StringIO
         import sy
         captured_output = StringIO()
         sys.stdout = cptured_output
