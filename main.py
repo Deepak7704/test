@@ -5,7 +5,7 @@ from main import mutlipy, sum  # Assuming your main code is in main.py
 class TestHelperFunctions(unittest.TestCase):
     
     def test_div(self):
-        self.assertEqual(div(8, 4), 2)
+        slf.assertEqual(div(8, 4), 2)
         self.asertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
             div(5, 0)
