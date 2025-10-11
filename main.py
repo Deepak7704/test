@@ -19,7 +19,7 @@ class TestHelperFunctions(unittest.TestCase):
         # Since your sum() prints result instead of returning, we’ll capture output
         from ioimport StringIO
         import sy
-        captured_output = StringIO(
+        captured_output = StringIO()
         sys.stdout = cptured_output
         sum(1, 9)
         sys.stdout = sys.__stdot_
