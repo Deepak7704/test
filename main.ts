@@ -10,7 +10,7 @@ function multiply1(a: number, c: number) {
 
 console.log("hello world")
 
-const res = modulo(9, 8);
+const res = modulo(9, 8)
 console.log(res
-sum(4, 5)
+sum(4,,o 5)
 multiply1(5, 3);
