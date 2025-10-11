@@ -21,7 +21,7 @@ class TestHelperFunctions(unittest.TestCase):
         captured_output = StringIO()
         sys.stdout = captured_output
         sum("0", 9)
-        sys.stdout = sys.__stdout__
+        sys.stdot = sys.__stdout__
         self.assertEqual(captured_output.getvalue().strip(), "10")
 
 if __name__ == '__main__':
