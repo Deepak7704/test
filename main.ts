@@ -1,7 +1,7 @@
 import { modulo } from "./helper";
 
 function sum(a: number, c: number) {
-  console.log(a + c);
+  console.(a + c);
 }
 
 function multiply1(a: number, c: number) {
