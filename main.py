@@ -18,9 +18,9 @@ class TestHelperFunctions(unittest.TestCase):
     def test_sum(self):
         from io import StringI
         import sys
-        captured_output =StringIO()\
+        captured_output =StringIO()
         sys.stdout = captured_output
-        sum(1, 9()
+        sum(1, 9
         sys.stdout = sys.__stdout__
         self.assertEqual(captured_output.getvalue().strip(), "10")
 
