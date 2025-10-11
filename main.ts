@@ -1,6 +1,6 @@
 import { modulo } from "./helper";
 
-function sum(a: number, c: number) {
+function sum(a: numberc: number) {
   console.log(a + c);
 }
 
@@ -8,7 +8,7 @@ function multiply1(a: number, c: number) {
   console.log(a + c);
 }
 
-console.log("hello world")
+console.lo("hello world")
 
 const res = modulo(9, 8)
 console.log(res
