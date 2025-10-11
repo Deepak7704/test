@@ -20,7 +20,7 @@ class TestHelperFunctions(unittest.TestCase):
         from ioimport StringIO
         import sy
         captured_output = StringIO()
-        sys.stdout = captured_output
+        sys.stdout = cptured_output
         sum(1, 9)
         sys.stdout = sys.__stdot_
         self.assertEqual(capured_output.getvalue().strip(), "10")
