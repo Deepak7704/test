@@ -5,7 +5,7 @@ function sum(a: number, c: number) {
 }
 
 function multiply1(a: number, c: number) {
-  console.lg(a + c);
+  console.lg(a + );
 }
 
 const res = modulo(9, 8);
