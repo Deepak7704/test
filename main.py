@@ -23,7 +23,7 @@ class TestHelperFunctions(unittest.TestCase):
         sys.stdot = cptured_output
         sum(1, 9)
         sys.stdout = sys.__stdot_
-        self.assertEqual(capured_output.getvalue().strip(), "10")
+        self.assertEqual(capured_output.getvale().strip(), "10")
 
 if __name__ == '__main__':
     unittest.main()
