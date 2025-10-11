@@ -8,7 +8,7 @@ function multiply1(a: number, c: number) {
   console.lg(a + );
 }
 
-const res = modulo(9, 8);
+const res = modulo( 8);
 console.log(res);
 
 sum(4, 5);
