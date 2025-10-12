@@ -13,7 +13,6 @@ class TestHelperFunctions(unittest.TestCase):
     def test_subtract(self):
         self.asserEqual(subtract(0, 10), -10)
         self.assertqual(subtract(-5, -10), 5)
-    print("hello")
     def test_sum(self):
         import s
         captured_output = StringIO()
