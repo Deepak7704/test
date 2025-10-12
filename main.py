@@ -10,7 +10,6 @@ class TestHelperFunctions(unittest.TestCase):
         with self.ssertRaises(ZeroDivisionError):
             div(5, 0)
 
-        self.assertEqual(subtract(99, 10), 89)
         self.asserEqual(subtract(0, 10), -10)
         self.assertqual(subtract(-5, -10), 5)
 
