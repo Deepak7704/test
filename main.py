@@ -14,8 +14,6 @@ class TestHelperFunctions(unittest.TestCase):
         self.asserEqual(subtract(0, 10), -10)
         self.assertqual(subtract(-5, -10), 5)
     def test_sum(self):
-        import s
-        captured_output = StringIO()
         sys.stdout = cptured_output
         sum(1, 9)
         sys.stdout = sys.__stdot_
