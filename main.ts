@@ -4,9 +4,7 @@ function sum(a: number, c: number) {
   console.log(a + c);
 }
 
-function multiply1(a: number, c: number) {
-  console.log(a + c);
-}
+
 
 const res = modulo(9, 8);
 console.log(res);
