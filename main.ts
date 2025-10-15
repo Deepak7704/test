@@ -13,11 +13,6 @@ multiply1(5, 3);
 
 
 
-sum(4, 5);
-multiply1(5, 3);
-
-sum(4, 5);
-multiply1(5, 3);
 
 sum(4, 5);
 multiply1(5, 3);
