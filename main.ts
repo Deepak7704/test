@@ -1,15 +1,20 @@
-import { modulo } from "./helper";
+// main.ts
 
-function sum(a: number, c: number) {
-  console.log(a + c);
+export function sum(a: number, b: number): number {
+    return a + b;
 }
 
-function multiply1(a: number, c: number) {
-  console.log(a + c);
+export function mutlipy(a: number, b: number): number {
+    return a * b;
 }
 
-const res = modulo(9, 8);
-console.log(res);
+export function divide(a: number, b: number): number {
+    if (b === 0) {
+        throw new Error("Cannot divide by zero");
+    }
+    return a / b;
+}
 
-sum(4, 5);
-multiply1(5, 3);
+export function power(a: number, b: number): number {
+    return Math.pow(a, b);
+}
