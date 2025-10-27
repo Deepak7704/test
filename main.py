@@ -1,6 +1,11 @@
 import unittest
 from helper import subtract, div
+
+def divide(x, y):
+    return x / y
 from main import mutlipy, sum  # Assuming your main code is in main.py
+
+from helper import divide
 
 class TestHelperFunctions(unittest.TestCase):
     
