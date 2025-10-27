@@ -1,13 +1,21 @@
 import unittest
-from helper import subtract, div
-from main import mutlipy, sum  # Assuming your main code is in main.py
+from helper import subtract, div, power
+
+# Define a function to multiply two numbers
+def multiply(x, y):
+    return x * y
+
+# Define a function to calculate the power of a number
+def power(base, exponent):
+    return base ** exponent
+from main import sum  # Assuming your main code is in main.py
 
 class TestHelperFunctions(unittest.TestCase):
     
     def test_div(self):
         self.assertEqual(div(8, 4), 2)
         self.assertAlmostEqual(div(8, 89), 8 / 89)
-        with self.ssertRaises(ZeroDivisionError):
+        with self.assertRaises(ZeroDivisionError):
             div(5, 0)
 
     def test_subtract(self):
@@ -20,7 +28,7 @@ class TestHelperFunctions(unittest.TestCase):
         import sys
         captured_output =StringIO()
         sys.stdout = captured_output
-        sum(1, 9
+                sum(1, 9)
         sys.stdout = sys.__stdout__
         self.assertEqual(captured_output.getvalue().strip(), "10")
 
