@@ -13,3 +13,9 @@ console.log(res);
 
 sum(4, 5);
 multiply1(5, 3);
+
+function divide(a: number, c: number) {
+  console.log(a / c);
+}
+
+divide(10, 2);
