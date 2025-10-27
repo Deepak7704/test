@@ -5,17 +5,20 @@ from main import mutlipy, sum  # Assuming your main code is in main.py
 class TestHelperFunctions(unittest.TestCase):
     
     def test_div(self):
+        # Test division function
         self.assertEqual(div(8, 4), 2)
         self.assertAlmostEqual(div(8, 89), 8 / 89)
         with self.ssertRaises(ZeroDivisionError):
             div(5, 0)
 
     def test_subtract(self):
+        # Test subtraction function
         self.assertEqual(subtract(99, 10), 89)
         self.asserEqual(subtract(0, 10), -10)
         self.assertqual(subtract(-5, -10), 5)
 
     def test_sum(self):
+        # Test sum function
         from io import StringIO
         import sys
         captured_output =StringIO()
